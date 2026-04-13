@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>RADICI — Beyond The Name</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Lato:wght@300;400;700&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- Progress bar -->
+  <div class="progress-bar" id="progressBar"></div>
+
+  <!-- Slide counter -->
+  <div class="slide-counter" id="slideCounter">1 / 12</div>
+
+  <!-- Navigation arrows -->
+  <button class="nav-btn nav-prev" id="prevBtn" aria-label="Slide precedente">&#8592;</button>
+  <button class="nav-btn nav-next" id="nextBtn" aria-label="Slide successiva">&#8594;</button>
+
+  <!-- Dot navigation -->
+  <div class="dots" id="dotsContainer"></div>
+
+  <!-- Slides wrapper -->
+  <div class="slides-wrapper" id="slidesWrapper">
+
+    <!-- SLIDE 1: Title -->
+    <section class="slide slide-title" data-index="0">
+      <div class="tree-bg"></div>
+      <div class="slide-content center">
+        <div class="logo-badge">PODCAST</div>
+        <h1 class="title-main">RADICI</h1>
+        <div class="title-divider">
+          <span class="divider-line"></span>
+          <span class="divider-icon">&#9670;</span>
+          <span class="divider-line"></span>
+        </div>
+        <h2 class="title-sub">BEYOND THE NAME</h2>
+        <p class="title-tagline">Oltre il nome, la storia vera</p>
+      </div>
+    </section>
+
+    <!-- SLIDE 2: Il Concept -->
+    <section class="slide slide-dark" data-index="1">
+      <div class="slide-content">
+        <div class="section-label">01 — Il Concept</div>
+        <h2 class="slide-title">Due Voci, Una Storia</h2>
+        <div class="two-col">
+          <div class="card card-gold">
+            <div class="card-icon">✍</div>
+            <h3>La Giornalista</h3>
+            <p>Esperienza consolidata in cronaca e attualità. Rigore narrativo, profondità d'analisi e un'ironia tagliente. Profonda sensibilità verso la catena dei legami familiari.</p>
+          </div>
+          <div class="card card-gold">
+            <div class="card-icon">✦</div>
+            <h3>La Ragazza</h3>
+            <p>Ventenne autentica e curiosa. Appassionata di storie pop e gossip di qualità. Energia fresca ed empatia generazionale verso il pubblico più giovane.</p>
+          </div>
+        </div>
+        <div class="highlight-box">
+          <p>Un podcast che usa il <strong>nome stesso dell'ospite</strong> — cognome, soprannome o nome d'arte — come chiave per aprire il <strong>genogramma familiare</strong> e ricostruire la storia vera dietro la persona pubblica.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- SLIDE 3: Tipologia Ospiti -->
+    <section class="slide slide-mid" data-index="2">
+      <div class="slide-content">
+        <div class="section-label">01 — Il Concept</div>
+        <h2 class="slide-title">Tipologia di Ospiti</h2>
+        <div class="grid-tags">
+          <span class="tag">🎬 Talenti dello spettacolo e cinema</span>
+          <span class="tag">📚 Letteratura e cultura</span>
+          <span class="tag">⚽ Sport</span>
+          <span class="tag">🏛 Personalità politiche</span>
+          <span class="tag">💼 Imprenditori e manager</span>
+          <span class="tag">👑 Figli di VIP ed eredi</span>
+          <span class="tag">⚖ Magistrati e inchieste</span>
+          <span class="tag">📰 Giornalisti investigativi</span>
+          <span class="tag">🎭 Storie di riscatto</span>
+          <span class="tag">💔 Scandali sociali e giudiziari</span>
+          <span class="tag">🌍 Inviati di guerra</span>
+          <span class="tag">🔁 Profonda redenzione</span>
+        </div>
+        <p class="slide-note">Personaggi con storie forti e di grande attualità — ogni nome merita di essere scavato.</p>
+      </div>
+    </section>
+
+    <!-- SLIDE 4: Produzione e Location -->
+    <section class="slide slide-dark" data-index="3">
+      <div class="slide-content">
+        <div class="section-label">02 — Produzione</div>
+        <h2 class="slide-title">Produzione di Alto Livello</h2>
+        <div class="feature-row">
+          <div class="feature-item">
+            <div class="feature-icon">🏠</div>
+            <h3>La Location</h3>
+            <p>Un'abitazione vera a <strong>Roma</strong>, trasformata in un set professionale. Ambiente caldo, intimo e accogliente — come entrare davvero in casa di qualcuno.</p>
+          </div>
+          <div class="feature-item">
+            <div class="feature-icon">🎥</div>
+            <h3>La Regia</h3>
+            <p>Team professionale dedicato. Regia di alto livello, redazione strutturata e segreteria di produzione per tutti gli aspetti organizzativi e logistici.</p>
+          </div>
+          <div class="feature-item">
+            <div class="feature-icon">📱</div>
+            <h3>I Social</h3>
+            <p>Gestione affidata a una delle più importanti società italiane di social media management. Strategia premium su Instagram, TikTok e Facebook.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SLIDE 5: Servizio Accompagnamento -->
+    <section class="slide slide-mid" data-index="4">
+      <div class="slide-content">
+        <div class="section-label">02 — Produzione</div>
+        <h2 class="slide-title">Il Servizio di Accompagnamento</h2>
+        <div class="timeline">
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-text">
+              <h3>Trasporto Premium</h3>
+              <p>Autista professionale dedicato con veicolo di rappresentanza. L'ospite viene accolto al massimo livello.</p>
+            </div>
+          </div>
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-text">
+              <h3>Documentazione Video</h3>
+              <p>Un videomaker segue l'intero trasferimento — dall'arrivo dell'auto fino all'ingresso nell'abitazione.</p>
+            </div>
+          </div>
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-text">
+              <h3>Contenuti Premium Social</h3>
+              <p>Queste sequenze diventano contenuti esclusivi per i canali Instagram e TikTok del programma.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SLIDE 6: Piatto della Memoria -->
+    <section class="slide slide-dark" data-index="5">
+      <div class="slide-content center-vert">
+        <div class="section-label">02 — Format Distintivo</div>
+        <h2 class="slide-title">Il Piatto della Memoria</h2>
+        <div class="big-icon">🍽</div>
+        <div class="quote-block">
+          <p>L'ospite racconta quale piatto rappresenti per lui il legame più profondo con le proprie radici.</p>
+          <div class="quote-sep"></div>
+          <p>Poco dopo, una <strong>persona cara</strong> porta esattamente quel piatto — preparato secondo la ricetta originale — creando un momento di <strong>grande impatto emotivo e visivo</strong>.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- SLIDE 7: Scherzo Telefonico -->
+    <section class="slide slide-mid" data-index="6">
+      <div class="slide-content center-vert">
+        <div class="section-label">02 — Format Distintivo</div>
+        <h2 class="slide-title">Lo Scherzo Telefonico</h2>
+        <div class="big-icon">📞</div>
+        <div class="quote-block">
+          <p>Un elemento <strong>live e imprevedibile</strong>: l'ospite chiama in diretta una persona legata alla sua vita, senza alcun preavviso.</p>
+          <div class="quote-sep"></div>
+          <p>Il momento genera emozioni autentiche e diventa uno dei <strong>segmenti più virali</strong> dell'episodio.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- SLIDE 8: Struttura Episodio -->
+    <section class="slide slide-dark" data-index="7">
+      <div class="slide-content">
+        <div class="section-label">03 — Struttura</div>
+        <h2 class="slide-title">Struttura dell'Episodio</h2>
+        <div class="duration-badge">45 — 50 minuti</div>
+        <div class="acts">
+          <div class="act">
+            <div class="act-number">01</div>
+            <div class="act-body">
+              <h3>Introduzione Calda</h3>
+              <span class="act-time">3 – 4 min</span>
+              <p>Accoglienza dell'ospite, atmosfera familiare e autentica.</p>
+            </div>
+          </div>
+          <div class="act-connector">▼</div>
+          <div class="act">
+            <div class="act-number">02</div>
+            <div class="act-body">
+              <h3>Intervista Profonda</h3>
+              <span class="act-time">20 – 25 min</span>
+              <p>Genogramma familiare, origini, legami. Attualità, vita di oggi, progetti e sfide. Tono sincero, rispettoso e profondo — con momenti di leggerezza e umanità.</p>
+            </div>
+          </div>
+          <div class="act-connector">▼</div>
+          <div class="act">
+            <div class="act-number">03</div>
+            <div class="act-body">
+              <h3>Momenti Live</h3>
+              <span class="act-time">10 – 12 min</span>
+              <p>Il Piatto della Memoria + Lo Scherzo Telefonico.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SLIDE 9: Target e Distribuzione -->
+    <section class="slide slide-mid" data-index="8">
+      <div class="slide-content">
+        <div class="section-label">04 — Distribuzione</div>
+        <h2 class="slide-title">Target e Distribuzione</h2>
+        <p class="slide-intro">Pubblico ampio e trasversale — dagli adolescenti agli adulti.</p>
+        <div class="distrib-grid">
+          <div class="distrib-item">
+            <div class="distrib-icon">▶</div>
+            <h3>YouTube</h3>
+            <p>Episodi integrali</p>
+          </div>
+          <div class="distrib-item">
+            <div class="distrib-icon">♪</div>
+            <h3>Spotify</h3>
+            <p>Audio completo</p>
+          </div>
+          <div class="distrib-item">
+            <div class="distrib-icon">📸</div>
+            <h3>Instagram</h3>
+            <p>Clip quotidiane</p>
+          </div>
+          <div class="distrib-item">
+            <div class="distrib-icon">♟</div>
+            <h3>TikTok</h3>
+            <p>Contenuti virali</p>
+          </div>
+          <div class="distrib-item">
+            <div class="distrib-icon">f</div>
+            <h3>Facebook</h3>
+            <p>Community</p>
+          </div>
+        </div>
+        <div class="sponsor-note">
+          <strong>Sponsor integration:</strong> contenuti quotidiani dedicati, promozione pre-episodio, logo sul set e banner durante la puntata.
+        </div>
+      </div>
+    </section>
+
+    <!-- SLIDE 10: Obiettivi di Crescita -->
+    <section class="slide slide-dark" data-index="9">
+      <div class="slide-content">
+        <div class="section-label">04 — Crescita</div>
+        <h2 class="slide-title">Obiettivi — Primi 12 Mesi</h2>
+        <div class="growth-table">
+          <div class="growth-header">
+            <span></span>
+            <span>3 mesi</span>
+            <span>6 mesi</span>
+            <span>A regime</span>
+          </div>
+          <div class="growth-row">
+            <span class="growth-label">📺 YouTube / episodio</span>
+            <span>50K – 80K</span>
+            <span>150K – 300K</span>
+            <span>150K – 500K+</span>
+          </div>
+          <div class="growth-row">
+            <span class="growth-label">🎧 Spotify / episodio</span>
+            <span>—</span>
+            <span>—</span>
+            <span>350K+</span>
+          </div>
+          <div class="growth-row">
+            <span class="growth-label">👥 Follower social</span>
+            <span>100K – 250K</span>
+            <span>—</span>
+            <span>Crescita continua</span>
+          </div>
+          <div class="growth-row">
+            <span class="growth-label">🎬 Views per clip</span>
+            <span>20K – 350K</span>
+            <span>—</span>
+            <span>500K – 5M+</span>
+          </div>
+        </div>
+        <p class="growth-start">Partenza: ~10.000 follower</p>
+      </div>
+    </section>
+
+    <!-- SLIDE 11: Perché Radici -->
+    <section class="slide slide-mid" data-index="10">
+      <div class="slide-content">
+        <div class="section-label">05 — Il Perché</div>
+        <h2 class="slide-title">Perché Radici Beyond The Name</h2>
+        <div class="why-list">
+          <div class="why-item">
+            <span class="why-check">◆</span>
+            <p><strong>Format unico</strong> nel panorama italiano dei podcast e dei contenuti digitali</p>
+          </div>
+          <div class="why-item">
+            <span class="why-check">◆</span>
+            <p><strong>Produzione di altissimo livello</strong> — location autentica, regia professionale, team dedicato</p>
+          </div>
+          <div class="why-item">
+            <span class="why-check">◆</span>
+            <p><strong>Esperienza immersiva</strong> mai vista prima in Italia grazie al servizio premium e alla location esclusiva</p>
+          </div>
+          <div class="why-item">
+            <span class="why-check">◆</span>
+            <p><strong>Elementi distintivi e virali</strong> — Il Piatto della Memoria e Lo Scherzo Telefonico live</p>
+          </div>
+          <div class="why-item">
+            <span class="why-check">◆</span>
+            <p><strong>Strategia di distribuzione moderna</strong> — social management di altissimo livello</p>
+          </div>
+          <div class="why-item">
+            <span class="why-check">◆</span>
+            <p><strong>Forte impatto culturale a lungo termine</strong> — emozione autentica + potenziale virale</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SLIDE 12: Closing -->
+    <section class="slide slide-title" data-index="11">
+      <div class="tree-bg"></div>
+      <div class="slide-content center">
+        <div class="closing-icon">🌳</div>
+        <h2 class="closing-title">Ogni nome<br/>nasconde una storia.</h2>
+        <div class="title-divider">
+          <span class="divider-line"></span>
+          <span class="divider-icon">&#9670;</span>
+          <span class="divider-line"></span>
+        </div>
+        <p class="closing-sub">Noi la raccontiamo.</p>
+        <div class="closing-brand">RADICI — BEYOND THE NAME</div>
+      </div>
+    </section>
+
+  </div><!-- end slides-wrapper -->
+
+  <script src="main.js"></script>
+</body>
+</html>
