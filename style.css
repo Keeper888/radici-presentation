@@ -224,6 +224,10 @@ html, body {
   gap: 20px;
   margin-bottom: 24px;
 }
+.single-col {
+  max-width: 480px;
+  margin-bottom: 24px;
+}
 .card {
   padding: 24px 28px;
   border: 1px solid var(--border);
